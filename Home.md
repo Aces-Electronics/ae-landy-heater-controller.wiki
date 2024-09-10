@@ -1,3 +1,3 @@
-# Quick start guides:
+# Quickstart Guides:
 * [JonoTron-3000 v0.2/0.3](https://github.com/Aces-Electronics/ae-landy-heater-controller/wiki/Quick-Start-Guide) 
 
