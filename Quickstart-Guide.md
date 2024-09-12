@@ -8,7 +8,7 @@
 	 - 1 x bullet - male
  - 1 x QR code - links to this guide
  - 1 x AE Equipped sticker
- - 
+
 ## What's not in the box:
  - Power supply cable (30A)
  - Power supply fuse (30A)
